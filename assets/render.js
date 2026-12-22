@@ -159,7 +159,7 @@ ${list(settings.payments).length ? `<h3>Payment</h3><ul class="payments">${items
 <section id="contact"><h2>Contact</h2><p>${escapeHtml(settings.contactText)}</p>
 ${discord ? `<div class="discord"><div><span>Discord</span><strong>${discord}</strong></div><button class="button" type="button" data-copy="${discord}">Copy username</button></div>` : ''}
 <ul class="socials">${socialLinks(settings)}</ul></section>
-<p class="legal">© ${new Date().getFullYear()} ${escapeHtml(settings.name)}. All work shown belongs to its author. Please ask before reusing it.</p>
+<p class="legal">© ${new Date().getFullYear()} ${escapeHtml(settings.name)}. All rights reserved. Copying, reusing or redistributing any work on this site is not allowed.</p>
 </footer>`;
 }
 
