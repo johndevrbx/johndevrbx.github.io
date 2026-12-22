@@ -1,6 +1,163 @@
 {
-  "updatedAt": "2026-12-22T23:21:22.622Z",
+  "updatedAt": "2026-12-22T23:28:35.844Z",
   "projects": [
+    {
+      "id": "stylized-medieval-asset-pack",
+      "type": "work",
+      "title": "Stylized Medieval Asset Pack",
+      "categories": [
+        "3d-models"
+      ],
+      "summary": "A complete medieval kit: towns, castles, nature and interiors in one matching style.",
+      "description": "Everything needed to build a medieval world with a single look.\n\n- Houses, windmill, lighthouse, docks and boats\n- Modular castle walls, towers and gates\n- Trees, rocks, plants and ponds\n- Market stalls, signs and village props\n- Furniture and interior props",
+      "cover": "/assets/uploads/9cb16f1c4871f900.webp",
+      "featured": true,
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/ba407593b790b8c6.webp",
+          "width": 1920,
+          "height": 960,
+          "caption": "Full collection"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/435f737647a7f65b.webp",
+          "width": 1920,
+          "height": 960,
+          "caption": "Town and harbor"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/2973acd639015456.webp",
+          "width": 1920,
+          "height": 960,
+          "caption": "Castle building kit"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/99e65991433abc75.webp",
+          "width": 1920,
+          "height": 960,
+          "caption": "Nature"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/7335a1cb3b652ca1.webp",
+          "width": 1920,
+          "height": 960,
+          "caption": "Village life"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/86e89a39988617be.webp",
+          "width": 1920,
+          "height": 960,
+          "caption": "Interiors and props"
+        }
+      ],
+      "tags": [
+        "Modeling",
+        "Modular kit"
+      ]
+    },
+    {
+      "id": "mystical-dungeon-quest-maps",
+      "type": "work",
+      "title": "Mystical Dungeon Quest Maps",
+      "categories": [
+        "buildings"
+      ],
+      "summary": "A village lobby and torch-lit dungeon rooms for a dungeon quest game.",
+      "description": "A mountain village that works as the lobby, with a merchant, daily chest and dungeon portal, plus a set of connected dungeon rooms.",
+      "cover": "/assets/uploads/fe9fda40cc511450.webp",
+      "featured": true,
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/5e0eb411220b646c.webp",
+          "width": 1359,
+          "height": 634,
+          "caption": "Village overview"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/41e0e4381afb1d0e.mp4",
+          "poster": "/assets/uploads/34bba9379fed8a89.webp",
+          "width": 1360,
+          "height": 688,
+          "caption": "Map flythrough"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/a61876366aa0346b.webp",
+          "width": 1359,
+          "height": 640,
+          "caption": "Lobby with fountain and dungeon portal"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/79a0dafa7a460720.webp",
+          "width": 1359,
+          "height": 612,
+          "caption": "Merchant by the river"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/d5502624fc693ca9.webp",
+          "width": 820,
+          "height": 512,
+          "caption": "Connected dungeon rooms"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/f81645c5dd8cefb7.webp",
+          "width": 820,
+          "height": 512,
+          "caption": "Sun altar room"
+        }
+      ],
+      "tags": [
+        "Map building",
+        "Lighting"
+      ]
+    },
+    {
+      "id": "golem-bosses",
+      "type": "work",
+      "title": "Golem Bosses",
+      "categories": [
+        "systems"
+      ],
+      "summary": "Boss scripting, modeling, particles & sound by me.",
+      "description": "Golem bosses. Scripting, model, particles and sound created by me.",
+      "cover": "/assets/uploads/74abc0b72340048b.webp",
+      "featured": true,
+      "media": [
+        {
+          "type": "video",
+          "url": "/assets/uploads/7a6bebd72cc3407e.mp4",
+          "poster": "/assets/uploads/74abc0b72340048b.webp",
+          "width": 768,
+          "height": 480,
+          "caption": "Main showcase"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/29c03ba3d978a4b7.mp4",
+          "poster": "/assets/uploads/1277a72a4f7c5a01.webp",
+          "width": 768,
+          "height": 480,
+          "caption": "Additional showcase"
+        }
+      ],
+      "tags": [
+        "Scripting",
+        "Modeling",
+        "VFX",
+        "Sound"
+      ]
+    },
     {
       "id": "low-poly-cafe",
       "type": "work",
@@ -41,70 +198,6 @@
           "height": 863,
           "caption": "Roof and terrace overview"
         }
-      ]
-    },
-    {
-      "id": "golem-bosses",
-      "type": "work",
-      "title": "Golem Bosses",
-      "categories": [
-        "systems"
-      ],
-      "summary": "Boss scripting, modeling, particles & sound by me.",
-      "description": "Golem bosses. Scripting, model, particles and sound created by me.",
-      "cover": "/assets/uploads/74abc0b72340048b.webp",
-      "featured": true,
-      "media": [
-        {
-          "type": "video",
-          "url": "/assets/uploads/7a6bebd72cc3407e.mp4",
-          "poster": "/assets/uploads/74abc0b72340048b.webp",
-          "width": 768,
-          "height": 480,
-          "caption": "Main showcase"
-        },
-        {
-          "type": "video",
-          "url": "/assets/uploads/29c03ba3d978a4b7.mp4",
-          "poster": "/assets/uploads/1277a72a4f7c5a01.webp",
-          "width": 768,
-          "height": 480,
-          "caption": "Additional showcase"
-        }
-      ],
-      "tags": [
-        "Scripting",
-        "Modeling",
-        "VFX",
-        "Sound"
-      ]
-    },
-    {
-      "id": "skill-system",
-      "type": "work",
-      "title": "Skill System",
-      "categories": [
-        "systems"
-      ],
-      "summary": "Dash, FireBall, ThunderBolt & Cursed Beam.",
-      "description": "Dash, FireBall, ThunderBolt & Cursed Beam.\nSFX, VFX, animation and scripting created by me.",
-      "cover": "/assets/uploads/7e7a356daa39b253.webp",
-      "featured": false,
-      "media": [
-        {
-          "type": "video",
-          "url": "/assets/uploads/56bd991e649ff1d1.mp4",
-          "poster": "/assets/uploads/7e7a356daa39b253.webp",
-          "width": 768,
-          "height": 480,
-          "caption": "Skill System showcase"
-        }
-      ],
-      "tags": [
-        "Scripting",
-        "VFX",
-        "Animation",
-        "Sound"
       ]
     },
     {
@@ -164,6 +257,200 @@
       ]
     },
     {
+      "id": "100-stylized-weapons-pack",
+      "type": "work",
+      "title": "100 Stylized Weapons Pack",
+      "categories": [
+        "3d-models"
+      ],
+      "summary": "Swords, daggers, axes, hammers and polearms, from basic to legendary.",
+      "description": "A full weapon progression for an RPG or simulator. Higher tiers get their own shapes, glow and particles.",
+      "cover": "/assets/uploads/ecef128581c5ebb5.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/33ac5e6558d3d0b2.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Legendary swords"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/262e94959d46251b.mp4",
+          "poster": "/assets/uploads/57c91e5920ce3eed.webp",
+          "width": 1920,
+          "height": 1072,
+          "caption": "Legendary swords in motion",
+          "loop": true
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/ba70c8cb43f17d7e.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Swords"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/6359ed640f4c2515.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Daggers, axes and exotic weapons"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/404337cd7a9dbcd8.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Blunt weapons and polearms"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/7a2845c91d894137.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Full collection"
+        }
+      ],
+      "tags": [
+        "Modeling",
+        "VFX"
+      ]
+    },
+    {
+      "id": "skill-system",
+      "type": "work",
+      "title": "Skill System",
+      "categories": [
+        "systems"
+      ],
+      "summary": "Dash, FireBall, ThunderBolt & Cursed Beam.",
+      "description": "Dash, FireBall, ThunderBolt & Cursed Beam.\nSFX, VFX, animation and scripting created by me.",
+      "cover": "/assets/uploads/7e7a356daa39b253.webp",
+      "featured": false,
+      "media": [
+        {
+          "type": "video",
+          "url": "/assets/uploads/56bd991e649ff1d1.mp4",
+          "poster": "/assets/uploads/7e7a356daa39b253.webp",
+          "width": 768,
+          "height": 480,
+          "caption": "Skill System showcase"
+        }
+      ],
+      "tags": [
+        "Scripting",
+        "VFX",
+        "Animation",
+        "Sound"
+      ]
+    },
+    {
+      "id": "stylized-anime-map",
+      "type": "work",
+      "title": "Stylized Anime Map",
+      "categories": [
+        "buildings"
+      ],
+      "summary": "A forest valley with a crystal temple, rune circle and winding path.",
+      "cover": "/assets/uploads/f9e83062f00e6973.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/4120039dc1106ef9.webp",
+          "width": 824,
+          "height": 441,
+          "caption": "Crystal temple"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/f038daa413ef7b86.webp",
+          "width": 824,
+          "height": 441,
+          "caption": "Valley overview"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/04eb189f8ae26719.webp",
+          "width": 824,
+          "height": 441,
+          "caption": "Rune circle"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/efd4d9215f2e2543.webp",
+          "width": 824,
+          "height": 441,
+          "caption": "Path from the spawn"
+        }
+      ],
+      "tags": [
+        "Map building",
+        "Lighting"
+      ]
+    },
+    {
+      "id": "100-stylized-pickaxes-pack",
+      "type": "work",
+      "title": "100 Stylized Pickaxes Pack",
+      "categories": [
+        "3d-models"
+      ],
+      "summary": "Pickaxes for mining games, from starter tools to mythic designs with effects.",
+      "description": "Themed tiers for a complete mining progression: starter, ores, gems, elemental and mythic.",
+      "cover": "/assets/uploads/cd86b6444daeda4e.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/796af98febd6a99b.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Mythic tier"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/39d35159901ba76f.mp4",
+          "poster": "/assets/uploads/610cef2ca128582c.webp",
+          "width": 1920,
+          "height": 1072,
+          "caption": "Full collection with effects",
+          "loop": true
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/ad81f56f07a2f941.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Mythic close-up"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/d2cf23818a9dff65.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Elemental tier"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/8596c517954c3ef7.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Starter, ores and gems"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/448bf8cc56470737.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Full collection"
+        }
+      ],
+      "tags": [
+        "Modeling",
+        "VFX"
+      ]
+    },
+    {
       "id": "medieval-forest-castle-stud-map",
       "type": "work",
       "title": "Medieval Forest Castle Stud Map",
@@ -220,52 +507,57 @@
       ]
     },
     {
-      "id": "simulator-island-stud-map",
+      "id": "fishing-rods-pack",
       "type": "work",
-      "title": "Simulator Island Stud Map",
+      "title": "Fishing Rods Pack",
       "categories": [
-        "buildings"
+        "3d-models"
       ],
-      "summary": "6 Bases simulator stud-style map",
-      "description": "",
-      "cover": "/assets/uploads/b29bec68e75a4027.webp",
-      "featured": false,
+      "summary": "Themed fishing rods and spears, from simple wood to legendary designs.",
+      "description": "Each rod has its own reel, line, bobber and hook, with glow and particles on the higher tiers.",
+      "cover": "/assets/uploads/36fc7f1a030cbdb1.webp",
       "media": [
         {
           "type": "image",
-          "url": "/assets/uploads/055e238110fcc5f4.webp",
-          "width": 783,
-          "height": 552,
-          "caption": ""
+          "url": "/assets/uploads/78cc5eabf62c4e04.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Legendary rods"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/ee17ea83d65ec9f6.mp4",
+          "poster": "/assets/uploads/f3aa0248e8f65cd6.webp",
+          "width": 1920,
+          "height": 1072,
+          "caption": "Flyby of the full collection",
+          "loop": true
         },
         {
           "type": "image",
-          "url": "/assets/uploads/b12494bc0e6527f9.webp",
-          "width": 783,
-          "height": 552,
-          "caption": ""
+          "url": "/assets/uploads/ae3ae88b13e23c01.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Elemental rods"
         },
         {
           "type": "image",
-          "url": "/assets/uploads/6223e94994311565.webp",
-          "width": 783,
-          "height": 552,
-          "caption": ""
+          "url": "/assets/uploads/b3ea0ab36347de3f.webp",
+          "width": 1000,
+          "height": 500,
+          "caption": "Glowing rods"
         },
         {
           "type": "image",
-          "url": "/assets/uploads/a5bc93903c58f420.webp",
-          "width": 783,
-          "height": 552,
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "/assets/uploads/3e60274f89a16992.webp",
-          "width": 783,
-          "height": 552,
-          "caption": ""
+          "url": "/assets/uploads/9041ce30e87c5bc8.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Full collection"
         }
+      ],
+      "tags": [
+        "Modeling",
+        "VFX"
       ]
     },
     {
@@ -322,6 +614,215 @@
           "height": 552,
           "caption": ""
         }
+      ]
+    },
+    {
+      "id": "axe-and-jin-woo-dagger",
+      "type": "work",
+      "title": "Axe and Jin Woo Dagger",
+      "categories": [
+        "3d-models"
+      ],
+      "summary": "A crystal battle axe and a dagger inspired by Sung Jin-Woo.",
+      "cover": "/assets/uploads/5d083b616adcb2d9.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/a0d759ec3af454c2.webp",
+          "width": 782,
+          "height": 566,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/2d92b5f504be12d0.webp",
+          "width": 839,
+          "height": 562,
+          "caption": ""
+        }
+      ],
+      "tags": [
+        "Modeling"
+      ]
+    },
+    {
+      "id": "fight-combat-tool-skills",
+      "type": "work",
+      "title": "Fight Combat Tool Skills",
+      "categories": [
+        "systems"
+      ],
+      "summary": "A complete combat system with 3 skills. VFX, SFX, Animation and Scripting, all created by me.",
+      "description": "",
+      "cover": "/assets/uploads/bcb2c88947829c3d.webp",
+      "featured": false,
+      "media": [
+        {
+          "type": "video",
+          "url": "/assets/uploads/c8884f4e2975ced2.mp4",
+          "poster": "/assets/uploads/bcb2c88947829c3d.webp",
+          "width": 816,
+          "height": 480,
+          "caption": ""
+        }
+      ],
+      "tags": [
+        "Scripting",
+        "VFX",
+        "Animation",
+        "Sound"
+      ]
+    },
+    {
+      "id": "stylized-bows-pack",
+      "type": "work",
+      "title": "Stylized Bows Pack",
+      "categories": [
+        "3d-models"
+      ],
+      "summary": "Bows in elemental, legendary and mythic tiers, each with its own string glow and effects.",
+      "cover": "/assets/uploads/708d1cd700750b87.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/9d86d6333a64d8dc.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Mythic close-up"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/ac558d14e74cfd25.mp4",
+          "poster": "/assets/uploads/6fb0e3b5027c683c.webp",
+          "width": 1920,
+          "height": 1072,
+          "caption": "Full collection with effects",
+          "loop": true
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/96ce83c09045175a.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Mythic tier"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/62b1c161bbd75c03.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Legendary tier"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/2ca56dd16d4f1bde.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Elemental tier"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/74b2ba236ca87adc.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Full collection"
+        }
+      ],
+      "tags": [
+        "Modeling",
+        "VFX"
+      ]
+    },
+    {
+      "id": "simulator-island-stud-map",
+      "type": "work",
+      "title": "Simulator Island Stud Map",
+      "categories": [
+        "buildings"
+      ],
+      "summary": "6 Bases simulator stud-style map",
+      "description": "",
+      "cover": "/assets/uploads/b29bec68e75a4027.webp",
+      "featured": false,
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/055e238110fcc5f4.webp",
+          "width": 783,
+          "height": 552,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/b12494bc0e6527f9.webp",
+          "width": 783,
+          "height": 552,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/6223e94994311565.webp",
+          "width": 783,
+          "height": 552,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/a5bc93903c58f420.webp",
+          "width": 783,
+          "height": 552,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/3e60274f89a16992.webp",
+          "width": 783,
+          "height": 552,
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "stud-egg-pack",
+      "type": "work",
+      "title": "Stud Egg Pack",
+      "categories": [
+        "3d-models"
+      ],
+      "summary": "Themed stud-style eggs for pet simulators.",
+      "cover": "/assets/uploads/99817ce5e113f4a9.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/218cb293bb0f0944.webp",
+          "width": 783,
+          "height": 547,
+          "caption": "Full pack"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/d62e265b3d7f931c.webp",
+          "width": 783,
+          "height": 547,
+          "caption": "Rare eggs"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/c47d73f57035e923.webp",
+          "width": 783,
+          "height": 547,
+          "caption": "Front view"
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/42071c4978d15a0f.webp",
+          "width": 783,
+          "height": 547,
+          "caption": "Side view"
+        }
+      ],
+      "tags": [
+        "Modeling"
       ]
     },
     {
@@ -400,34 +901,6 @@
           "height": 440,
           "caption": ""
         }
-      ]
-    },
-    {
-      "id": "fight-combat-tool-skills",
-      "type": "work",
-      "title": "Fight Combat Tool Skills",
-      "categories": [
-        "systems"
-      ],
-      "summary": "A complete combat system with 3 skills. VFX, SFX, Animation and Scripting, all created by me.",
-      "description": "",
-      "cover": "/assets/uploads/bcb2c88947829c3d.webp",
-      "featured": false,
-      "media": [
-        {
-          "type": "video",
-          "url": "/assets/uploads/c8884f4e2975ced2.mp4",
-          "poster": "/assets/uploads/bcb2c88947829c3d.webp",
-          "width": 816,
-          "height": 480,
-          "caption": ""
-        }
-      ],
-      "tags": [
-        "Scripting",
-        "VFX",
-        "Animation",
-        "Sound"
       ]
     }
   ]
