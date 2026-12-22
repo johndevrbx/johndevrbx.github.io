@@ -1,9 +1,27 @@
 {
-  "discord": "johndevlp",
+  "siteUrl": "https://johndevrbx.github.io",
+  "name": "JohnDev",
+  "role": "Roblox creator",
   "intro": "Roblox development, from the first mechanic to the final frame.",
-  "services": "Complete boss systems · Combat & skills · Auras & particles · Fully decorated, stylized maps · Exclusive asset packs · Project commissions",
-  "payments": "PayPal · Robux · Revenue share, depending on the project",
-  "backgroundVideo": "",
+  "avatar": "/assets/uploads/e57be1110aa6d506.webp",
+  "heroImage": "",
+  "accent": "#f5b82e",
+  "theme": "dark",
+  "discord": "johndevlp",
+  "contactText": "Commissions and collaborations: message me on Discord.",
+  "services": [
+    "Complete boss systems",
+    "Combat & skills",
+    "Auras & particles",
+    "Fully decorated, stylized maps",
+    "Exclusive asset packs",
+    "Project commissions"
+  ],
+  "payments": [
+    "PayPal",
+    "Robux",
+    "Revenue share, depending on the project"
+  ],
   "socials": [
     {
       "label": "ArtStation",
@@ -22,25 +40,44 @@
       "url": "https://x.com/Johndevlp"
     },
     {
-      "label": "BuiltByBit — Asset store",
+      "label": "BuiltByBit store",
       "url": "https://builtbybit.com/members/johndevlp.855853/"
     }
   ],
-  "showcase": [
+  "categories": [
     {
-      "type": "image",
-      "url": "",
-      "caption": "Systems & combat"
+      "id": "games",
+      "name": "Games",
+      "description": "Games I created or worked on, with my role in each one."
     },
     {
-      "type": "image",
-      "url": "",
-      "caption": "Skills & visual effects"
+      "id": "3d-models",
+      "name": "3D Models",
+      "description": "Characters, props and asset packs."
     },
     {
-      "type": "image",
-      "url": "",
-      "caption": "Worlds & animation"
+      "id": "buildings",
+      "name": "Buildings",
+      "description": "Decorated maps and buildings."
+    },
+    {
+      "id": "animations",
+      "name": "Animations",
+      "description": "Characters, combat, bosses, objects and cutscenes."
+    },
+    {
+      "id": "vfx",
+      "name": "VFX",
+      "description": "Auras, particles and complete skill effects."
+    },
+    {
+      "id": "systems",
+      "name": "Complete Systems",
+      "description": "Front-end and back-end, combat, bosses, webhooks and admin systems."
     }
-  ]
+  ],
+  "watermark": {
+    "on": false,
+    "text": "© JohnDev"
+  }
 }

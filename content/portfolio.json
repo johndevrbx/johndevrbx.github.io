@@ -1,286 +1,418 @@
 {
+  "updatedAt": "2026-12-22T20:33:24.781775Z",
   "projects": [
     {
+      "id": "low-poly-cafe",
+      "type": "work",
       "title": "Low-Poly Café",
-      "category": "buildings",
+      "categories": [
+        "buildings"
+      ],
       "summary": "A furnished café with outdoor seating and a warm, low-poly style.",
       "description": "A low-poly café building with a furnished interior, outdoor seating, striped parasols and an upper terrace.",
-      "cover": "/assets/uploads/low-poly-cafe-exterior.png",
-      "link": "",
+      "cover": "/assets/uploads/c79d9669ded75f78.webp",
       "featured": true,
-      "published": true,
       "media": [
         {
           "type": "image",
-          "url": "/assets/uploads/low-poly-cafe-exterior.png",
+          "url": "/assets/uploads/eee480efdff300d0.webp",
+          "width": 1568,
+          "height": 863,
           "caption": "Exterior and outdoor seating"
         },
         {
           "type": "image",
-          "url": "/assets/uploads/low-poly-cafe-front.png",
+          "url": "/assets/uploads/d66db591999b854e.webp",
+          "width": 1568,
+          "height": 863,
           "caption": "Front view and terrace"
         },
         {
           "type": "image",
-          "url": "/assets/uploads/low-poly-cafe-interior.png",
+          "url": "/assets/uploads/54b42892b68998d3.webp",
+          "width": 1568,
+          "height": 863,
           "caption": "Furnished café interior"
         },
         {
           "type": "image",
-          "url": "/assets/uploads/low-poly-cafe-overhead.png",
+          "url": "/assets/uploads/004197bd447d95ab.webp",
+          "width": 1568,
+          "height": 863,
           "caption": "Roof and terrace overview"
         }
       ]
     },
     {
+      "id": "golem-bosses",
+      "type": "work",
       "title": "Golem Bosses",
-      "category": "systems",
+      "categories": [
+        "systems",
+        "vfx"
+      ],
       "summary": "Boss scripting, modeling, particles & sound by me.",
       "description": "Golem bosses. Scripting, model, particles and sound created by me.",
-      "cover": "",
-      "link": "",
+      "cover": "/assets/uploads/74abc0b72340048b.webp",
       "featured": true,
-      "published": true,
       "media": [
         {
           "type": "video",
-          "url": "/assets/uploads/golem-bosses-main.mp4",
+          "url": "/assets/uploads/7a6bebd72cc3407e.mp4",
+          "poster": "/assets/uploads/74abc0b72340048b.webp",
+          "width": 768,
+          "height": 480,
           "caption": "Main showcase"
         },
         {
           "type": "video",
-          "url": "/assets/uploads/golem-bosses-extra.mp4",
+          "url": "/assets/uploads/29c03ba3d978a4b7.mp4",
+          "poster": "/assets/uploads/1277a72a4f7c5a01.webp",
+          "width": 768,
+          "height": 480,
           "caption": "Additional showcase"
         }
       ]
     },
     {
+      "id": "skill-system",
+      "type": "work",
       "title": "Skill System",
-      "category": "systems",
+      "categories": [
+        "systems",
+        "vfx",
+        "animations"
+      ],
       "summary": "Dash, FireBall, ThunderBolt & Cursed Beam.",
       "description": "Dash, FireBall, ThunderBolt & Cursed Beam.\nSFX, VFX, animation and scripting created by me.",
-      "cover": "/assets/uploads/6bd3864d-1fc4-466e-ba09-9fdbfb052f60.png",
-      "link": "",
+      "cover": "/assets/uploads/7e7a356daa39b253.webp",
       "featured": false,
-      "published": true,
       "media": [
         {
           "type": "video",
-          "url": "/assets/uploads/73fe1378-5907-489e-8d1f-7b43e195b658.mp4",
+          "url": "/assets/uploads/56bd991e649ff1d1.mp4",
+          "poster": "/assets/uploads/7e7a356daa39b253.webp",
+          "width": 768,
+          "height": 480,
           "caption": "Skill System showcase"
         }
       ]
     },
     {
+      "id": "wildwest-stud-map",
+      "type": "work",
       "title": "WildWest Stud Map",
-      "category": "buildings",
+      "categories": [
+        "buildings"
+      ],
       "summary": "1000x1000 WildWest Stud-Style Map",
       "description": "",
-      "cover": "/assets/uploads/50c87e84-24d4-4243-8ccd-c648ea4f16ed.png",
-      "link": "",
+      "cover": "/assets/uploads/531d3cbb69cf24ea.webp",
       "featured": true,
-      "published": true,
       "media": [
         {
           "type": "image",
-          "url": "/assets/uploads/d3e87e0a-6e12-4d98-845f-5448cdebc1d4.png",
+          "url": "/assets/uploads/b109c45aa8b5d4a5.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/61570892-3b77-4bb7-927b-752ba7af091b.png",
+          "url": "/assets/uploads/62fffb48bb06fc92.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/545505da-e8dd-4c0d-b68d-d9c13ade31d4.png",
+          "url": "/assets/uploads/5d6b9d11ae91692a.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/eed34fd6-bb8c-4bdc-b286-bed5ff6b7ef6.png",
+          "url": "/assets/uploads/1b4c5fa7de2ad4c5.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/248e1e8f-aff9-45f1-9a5e-f7e55a35e632.png",
+          "url": "/assets/uploads/82c99074a144707f.webp",
+          "width": 783,
+          "height": 552,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/0896030f07f6633a.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         }
       ]
     },
     {
+      "id": "medieval-forest-castle-stud-map",
+      "type": "work",
       "title": "Medieval Forest Castle Stud Map",
-      "category": "buildings",
+      "categories": [
+        "buildings"
+      ],
       "summary": "Medieval Forest Castle Stud Large Map",
       "description": "",
-      "cover": "/assets/uploads/6fb3af26-0d98-42ed-95ed-57c39c7796f6.png",
-      "link": "",
+      "cover": "/assets/uploads/e01a1df2745b2cb3.webp",
       "featured": false,
-      "published": true,
       "media": [
         {
           "type": "image",
-          "url": "/assets/uploads/83c470c2-033a-4ddc-9c87-f663cad239dd.png",
+          "url": "/assets/uploads/94f822e901e48f6d.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/b82cdfec-7029-4f85-89fd-22058fd077b1.png",
+          "url": "/assets/uploads/9c979591ba79fdfc.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/d4f7c870-8d37-45d3-8e57-4b275d3d7edd.png",
+          "url": "/assets/uploads/d228f43ca108bc5e.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/88c58c95-495b-4d25-a772-aa5ff45c43b7.png",
+          "url": "/assets/uploads/2d548606ca1680fd.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/3fed28c4-01ea-4575-8734-f1ade63e57ac.png",
+          "url": "/assets/uploads/6d61cf58d20861bc.webp",
+          "width": 783,
+          "height": 552,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/7444b52bc2ce9859.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         }
       ]
     },
     {
+      "id": "simulator-island-stud-map",
+      "type": "work",
       "title": "Simulator Island Stud Map",
-      "category": "buildings",
+      "categories": [
+        "buildings"
+      ],
       "summary": "6 Bases simulator stud-style map",
       "description": "",
-      "cover": "/assets/uploads/2335322a-f7d9-4c71-aa2e-a1ba80a0e8c2.png",
-      "link": "",
+      "cover": "/assets/uploads/b29bec68e75a4027.webp",
       "featured": false,
-      "published": true,
       "media": [
         {
           "type": "image",
-          "url": "/assets/uploads/097fa269-3bf8-49b5-9edc-1b2bec0c1c24.png",
+          "url": "/assets/uploads/055e238110fcc5f4.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/0f09fd99-c2c1-4a21-8d97-e759873e7916.png",
+          "url": "/assets/uploads/b12494bc0e6527f9.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/77adbed1-c0cd-4eb0-b753-58f2a8d4f4c4.png",
+          "url": "/assets/uploads/6223e94994311565.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/778a2098-43e3-4df8-8be1-9e2009e8d7d4.png",
+          "url": "/assets/uploads/a5bc93903c58f420.webp",
+          "width": 783,
+          "height": 552,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/3e60274f89a16992.webp",
+          "width": 783,
+          "height": 552,
           "caption": ""
         }
       ]
     },
     {
+      "id": "city-stud-style-map",
+      "type": "work",
       "title": "City Stud-Style Map",
-      "category": "buildings",
+      "categories": [
+        "buildings"
+      ],
       "summary": "1000x1000 City Stud Map",
       "description": "",
-      "cover": "/assets/uploads/f090b96d-eb61-4d70-a50e-459c414d356c.png",
-      "link": "",
+      "cover": "/assets/uploads/239cd8e780ea7882.webp",
       "featured": false,
-      "published": true,
       "media": [
         {
           "type": "image",
-          "url": "/assets/uploads/0cc764b3-63ad-47bc-bdb1-fc9851a56441.png",
+          "url": "/assets/uploads/a789c0feea2721b0.webp",
+          "width": 779,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/f2fe745d-7540-429b-a2a4-4de20ebef5cc.png",
+          "url": "/assets/uploads/33fb8d940a955490.webp",
+          "width": 779,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/4972cbe4-3ed6-4258-9fc4-9671e51b6bb1.png",
+          "url": "/assets/uploads/14fb0310cb2f1cee.webp",
+          "width": 779,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/b25baa14-c494-43c1-86b8-29135495ff18.png",
+          "url": "/assets/uploads/7a221b6e44505528.webp",
+          "width": 779,
+          "height": 552,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/9a43f96d-b3a0-4691-873e-e9602f5e19ae.png",
+          "url": "/assets/uploads/2a807bf8ceeff147.webp",
+          "width": 779,
+          "height": 552,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/a86c4e511c282a2c.webp",
+          "width": 779,
+          "height": 552,
           "caption": ""
         }
       ]
     },
     {
+      "id": "auras-small-pack",
+      "type": "work",
       "title": "Auras Small Pack",
-      "category": "vfx",
+      "categories": [
+        "vfx"
+      ],
       "summary": "",
       "description": "",
-      "cover": "/assets/uploads/952fa594-df5e-4f63-8d40-39f02b84e946.png",
-      "link": "",
+      "cover": "/assets/uploads/c4a1e7d90c4c7f7e.webp",
       "featured": false,
-      "published": true,
       "media": [
         {
           "type": "video",
-          "url": "/assets/uploads/6f069954-ba4f-46a1-92d8-b4c42f19900d.mp4",
+          "url": "/assets/uploads/1660b96f55c65cd1.mp4",
+          "poster": "/assets/uploads/c4a1e7d90c4c7f7e.webp",
+          "width": 816,
+          "height": 480,
           "caption": ""
         }
       ]
     },
     {
+      "id": "simulator-zones-map",
+      "type": "work",
       "title": "Simulator Zones Map",
-      "category": "buildings",
+      "categories": [
+        "buildings"
+      ],
       "summary": "A large map for one punch simulator x with several zones",
       "description": "",
-      "cover": "/assets/uploads/fe0e40e5-98d2-4481-bf86-1ce52404143b.png",
-      "link": "",
+      "cover": "/assets/uploads/7bb245aecafe209c.webp",
       "featured": false,
-      "published": true,
       "media": [
         {
           "type": "image",
-          "url": "/assets/uploads/5c3d1fc5-5ab5-42e8-82f2-ef956974b5aa.png",
+          "url": "/assets/uploads/143b49def9ac2227.webp",
+          "width": 783,
+          "height": 440,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/bea46ecb-4183-42a0-83b9-1f630a582030.png",
+          "url": "/assets/uploads/b39a6ea0bb510c53.webp",
+          "width": 783,
+          "height": 440,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/1ac13685-ed77-4583-be5d-57c73ec4fdf6.png",
+          "url": "/assets/uploads/65c3240cf3234e48.webp",
+          "width": 783,
+          "height": 440,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/893cab17-33de-4924-8627-84b4ba1f487e.png",
+          "url": "/assets/uploads/a3035d596d6458ca.webp",
+          "width": 783,
+          "height": 440,
           "caption": ""
         },
         {
           "type": "image",
-          "url": "/assets/uploads/c8b95ace-282d-4eb9-9438-c9c0bef77ea8.png",
+          "url": "/assets/uploads/f124135cb16b1816.webp",
+          "width": 783,
+          "height": 440,
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/e0f31f49c9e56f27.webp",
+          "width": 783,
+          "height": 440,
           "caption": ""
         }
       ]
     },
     {
+      "id": "fight-combat-tool-skills",
+      "type": "work",
       "title": "Fight Combat Tool Skills",
-      "category": "systems",
+      "categories": [
+        "systems",
+        "vfx",
+        "animations"
+      ],
       "summary": "A complete combat system with 3 skills. VFX, SFX, Animation and Scripting, all created by me.",
       "description": "",
-      "cover": "/assets/uploads/97c5bc8e-27b6-46fa-ba83-7fd685ce63a4.png",
-      "link": "",
+      "cover": "/assets/uploads/bcb2c88947829c3d.webp",
       "featured": false,
-      "published": true,
       "media": [
         {
           "type": "video",
-          "url": "/assets/uploads/cae1781c-6bfa-4816-8fc1-d43a43193f70.mp4",
+          "url": "/assets/uploads/c8884f4e2975ced2.mp4",
+          "poster": "/assets/uploads/bcb2c88947829c3d.webp",
+          "width": 816,
+          "height": 480,
           "caption": ""
         }
       ]
