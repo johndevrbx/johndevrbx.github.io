@@ -293,7 +293,7 @@ ${facts ? `<dl>${facts}</dl>` : ''}
 ${duties.length ? `<h2>What I did</h2><ul class="duties">${duties.map((d) => `<li>${escapeHtml(d)}</li>`).join('')}</ul>` : ''}
 ${description ? `<div class="text">${description}</div>` : ''}
 ${game ? `<p>Made for <a href="${projectPath(game)}">${escapeHtml(game.title)}</a></p>` : ''}
-${list(project.tags).length ? `<ul class="tags">${list(project.tags).map((t) => `<li>${escapeHtml(t)}</li>`).join('')}</ul>` : ''}
+${list(project.tags).length ? `<h2>Includes</h2><ul class="tags">${list(project.tags).map((t) => `<li>${escapeHtml(t)}</li>`).join('')}</ul>` : ''}
 <p class="hire">Want something like this? <a href="#contact">Message me on Discord</a></p>
 </aside>
 </article>

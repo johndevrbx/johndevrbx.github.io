@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:33:24.781775Z",
+  "updatedAt": "2026-12-22T23:21:22.622Z",
   "projects": [
     {
       "id": "low-poly-cafe",
@@ -48,8 +48,7 @@
       "type": "work",
       "title": "Golem Bosses",
       "categories": [
-        "systems",
-        "vfx"
+        "systems"
       ],
       "summary": "Boss scripting, modeling, particles & sound by me.",
       "description": "Golem bosses. Scripting, model, particles and sound created by me.",
@@ -72,6 +71,12 @@
           "height": 480,
           "caption": "Additional showcase"
         }
+      ],
+      "tags": [
+        "Scripting",
+        "Modeling",
+        "VFX",
+        "Sound"
       ]
     },
     {
@@ -79,9 +84,7 @@
       "type": "work",
       "title": "Skill System",
       "categories": [
-        "systems",
-        "vfx",
-        "animations"
+        "systems"
       ],
       "summary": "Dash, FireBall, ThunderBolt & Cursed Beam.",
       "description": "Dash, FireBall, ThunderBolt & Cursed Beam.\nSFX, VFX, animation and scripting created by me.",
@@ -96,6 +99,12 @@
           "height": 480,
           "caption": "Skill System showcase"
         }
+      ],
+      "tags": [
+        "Scripting",
+        "VFX",
+        "Animation",
+        "Sound"
       ]
     },
     {
@@ -398,9 +407,7 @@
       "type": "work",
       "title": "Fight Combat Tool Skills",
       "categories": [
-        "systems",
-        "vfx",
-        "animations"
+        "systems"
       ],
       "summary": "A complete combat system with 3 skills. VFX, SFX, Animation and Scripting, all created by me.",
       "description": "",
@@ -415,6 +422,12 @@
           "height": 480,
           "caption": ""
         }
+      ],
+      "tags": [
+        "Scripting",
+        "VFX",
+        "Animation",
+        "Sound"
       ]
     }
   ]

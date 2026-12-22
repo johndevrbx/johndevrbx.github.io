@@ -121,6 +121,8 @@ async function restore(remote) {
     if (mine) state.base = base;
     else state = fresh();
   }
+  // A work lives in a single category, so it never shows up twice on the site.
+  for (const p of state.portfolio.projects) if (p.categories?.length > 1) p.categories = p.categories.slice(0, 1);
   const referenced = referencedUploads(state.portfolio.projects, state.settings);
   const drafts = referencedUploads(state.portfolio.projects.filter((p) => p.draft), {});
   for (const path of await store.listFiles()) {
@@ -492,8 +494,8 @@ function renderSelection() {
   view.selected = new Set(chosen);
   if (!chosen.length) return box.replaceChildren();
   const each = (action) => { chosen.forEach(action); view.selected.clear(); touch(); renderList(); };
-  const category = h('select', { 'aria-label': 'Pôr na categoria', onchange: () => category.value && each((p) => { p.categories = [...new Set([...(p.categories || []), category.value])]; }) },
-    h('option', { value: '' }, 'Pôr na categoria…'), state.settings.categories.map((c) => h('option', { value: c.id }, c.name)));
+  const category = h('select', { 'aria-label': 'Mover para a categoria', onchange: () => category.value && each((p) => { p.categories = [category.value]; }) },
+    h('option', { value: '' }, 'Mover para a categoria…'), state.settings.categories.map((c) => h('option', { value: c.id }, c.name)));
   box.replaceChildren(h('div', { class: 'tools selected' }, h('strong', {}, `${chosen.length} ${chosen.length === 1 ? 'selecionado' : 'selecionados'}`), category,
     button('Virar rascunho', () => each((p) => { p.draft = true; })), button('Tirar de rascunho', () => each((p) => { delete p.draft; })),
     button('Excluir', () => removeProjects(chosen), 'danger'), button('Limpar seleção', () => { view.selected.clear(); renderList(); })));
@@ -562,9 +564,8 @@ function renderEditor(main) {
   const form = h('div', { class: 'form' },
     h('div', { class: 'tools' }, button('Voltar', () => go('work')), button('Excluir', () => removeProjects([project]), 'danger')),
     field(project, 'title', game ? 'Nome do jogo' : 'Título', { onchange: () => rename(project) }),
-    h('fieldset', {}, h('legend', {}, 'Categorias'), h('div', { class: 'chips' }, state.settings.categories.map((c) => check(c.name, project.categories?.includes(c.id), (on) => {
-      project.categories = state.settings.categories.map((x) => x.id).filter((id) => (id === c.id ? on : project.categories?.includes(id)));
-    })))),
+    h('fieldset', {}, h('legend', {}, 'Categoria principal'), h('div', { class: 'chips' }, state.settings.categories.map((c) => h('label', { class: 'check' },
+      h('input', { type: 'radio', name: 'category', checked: project.categories?.includes(c.id), onchange: () => { project.categories = [c.id]; touch(); } }), c.name)))),
     h('section', { class: 'drop', id: 'media-drop' }, h('strong', {}, 'Arraste imagens e vídeos, ou cole com Ctrl+V'),
       h('div', {}, button('Escolher arquivos', () => files.click()), files), h('div', { class: 'join' }, link, button('Adicionar link', addLink))),
     h('div', { id: 'media' }),
@@ -576,7 +577,7 @@ function renderEditor(main) {
     game && h('div', { class: 'pair' }, field(project, 'status', 'Situação', { options: ['Released', 'In development', 'Beta', 'Discontinued'] }), field(project, 'genre', 'Gênero', { placeholder: 'Simulator' })),
     h('div', { class: 'pair' }, field(project, 'period', 'Data ou período', { placeholder: '2026' }), game ? field(project, 'team', 'Equipe ou estúdio') : field(project, 'tools', 'Ferramentas', { placeholder: 'Blender, Roblox Studio' })),
     field(project, 'facts', 'Outras informações', { rows: 3, hint: 'Uma por linha, no formato "Nome: valor".', placeholder: game ? 'Visits: 1.2M' : 'Triangles: 3,400', ...pairs }),
-    field(project, 'tags', 'Tags', { hint: 'Separadas por vírgula. Ajudam na busca do site.', ...commas }),
+    field(project, 'tags', 'O que inclui', { placeholder: 'VFX, Animation, Scripting', hint: 'Separe por vírgula. Use para as outras áreas do trabalho: aparecem na página dele e na busca, sem repetir em outra categoria.', ...commas }),
     !game && field(project, 'link', 'Link externo', { type: 'url', placeholder: 'https://…' }),
     field(project, 'linkLabel', 'Texto do botão do link', { placeholder: game ? 'Play on Roblox' : 'View project' }),
     !game && others.length > 0 && h('div', { class: 'field' }, h('label', { for: 'game' }, 'Feito para qual jogo'), gameSelect),
