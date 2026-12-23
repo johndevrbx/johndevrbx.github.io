@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:14:40.231Z",
+  "updatedAt": "2026-12-23T02:15:18.921Z",
   "projects": [
     {
       "id": "mystical-mining-adventure",
@@ -82,17 +82,17 @@
         "buildings"
       ],
       "summary": "a map entirely produced and brought to life by me for my game Forge a Golem",
-      "cover": "/assets/uploads/682e9cc0d58e0d14.webp",
+      "cover": "/assets/uploads/d55e9d0ed7d3632d.webp",
       "media": [
         {
           "type": "image",
-          "url": "/assets/uploads/ada4d446cd08e868.webp",
+          "url": "/assets/uploads/7f6bcdba012870fd.webp",
           "width": 1920,
           "height": 1080
         },
         {
           "type": "image",
-          "url": "/assets/uploads/7f6bcdba012870fd.webp",
+          "url": "/assets/uploads/ada4d446cd08e868.webp",
           "width": 1920,
           "height": 1080
         },
