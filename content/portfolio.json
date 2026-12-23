@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-12-23T02:27:58.675Z",
+  "updatedAt": "2026-12-23T23:42:24.000Z",
   "projects": [
+    {
+      "id": "vfx-skills-pack",
+      "type": "work",
+      "title": "VFX Skills Pack",
+      "categories": [
+        "vfx"
+      ],
+      "featured": true,
+      "summary": "11 combat skills with original effects, from cast to impact.",
+      "description": "Eleven skills, each with its own shape, material and motion: a feathered serpent, a sword combo, crystals, liquid metal, stained glass, ink and more.\n\nThe main shapes are 3D meshes built and animated by code inside Roblox, with particles and light as support.",
+      "cover": "https://i.ytimg.com/vi/tPBKPdNKv3w/maxresdefault.jpg",
+      "layout": "carousel",
+      "media": [
+        {
+          "type": "youtube",
+          "url": "https://youtu.be/tPBKPdNKv3w",
+          "caption": "Full showcase, all 11 skills"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/78c53ff7d8ddbd18.mp4",
+          "poster": "/assets/uploads/176bd70a114a797c.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Quetzal Coil: a feathered serpent that dives and coils around the target"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/2c0d3fffa023c7ad.mp4",
+          "poster": "/assets/uploads/cda6f147f018c1db.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Luna Moth: sword combo with moth-wing slashes"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/b5bab9e593b5d797.mp4",
+          "poster": "/assets/uploads/58b8495460c125cf.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Gilded Fault: a molten gold crack that follows the terrain"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/841a1dd150354006.mp4",
+          "poster": "/assets/uploads/7ff0bec3bdd06fa1.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Bismuth Bloom: crystals that grow into a cage"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/6e114c01c9a55e62.mp4",
+          "poster": "/assets/uploads/ba74572e9b229801.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Lantern Shoji: a rift in the wall that throws lanterns"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/9a125899bc7f091b.mp4",
+          "poster": "/assets/uploads/8caf123513208937.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Ferroflux: magnetic needles that close into a spiked dome"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/3c45020aab1a7804.mp4",
+          "poster": "/assets/uploads/a03dc666a7a2cc41.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Indigo Pour: a curtain of thick ink"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/53e9077f8b377dc2.mp4",
+          "poster": "/assets/uploads/93c3d8a62132eecf.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Quicksilver: liquid metal that splits, hits and flows back"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/8b22260b2f2b73cf.mp4",
+          "poster": "/assets/uploads/18f43b0374ca14a4.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Bronze Toll: a piercing shockwave"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/e0891686887cedd6.mp4",
+          "poster": "/assets/uploads/15c623d383d285ae.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Aurora Mantle: an aura that reacts to movement"
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/c3df767fdaf885c4.mp4",
+          "poster": "/assets/uploads/a4fe5ed36d1848b1.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Rose Window: a stained-glass dome that cracks and shatters"
+        }
+      ],
+      "tools": "Roblox Studio, Luau",
+      "tags": [
+        "Skills",
+        "VFX",
+        "Scripting",
+        "Animation"
+      ]
+    },
     {
       "id": "mystical-mining-adventure",
       "type": "game",
