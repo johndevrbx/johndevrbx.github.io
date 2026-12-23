@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:36:44.012Z",
+  "updatedAt": "2026-12-23T01:40:08.218Z",
   "projects": [
     {
       "id": "one-punch-simulator-x",
@@ -16,6 +16,18 @@
           "url": "/assets/uploads/1d3e283d3b08766d.webp",
           "width": 1359,
           "height": 696
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/68645d3fca3ce9e4.webp",
+          "width": 938,
+          "height": 497
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/c6c9281881024a2d.webp",
+          "width": 787,
+          "height": 257
         }
       ],
       "role": "Co-Owner / Developer",
