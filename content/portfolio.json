@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-23T02:01:06.682Z",
+  "updatedAt": "2026-12-23T02:05:50.744Z",
   "projects": [
+    {
+      "id": "fantasy-rpg-game-map-high-poly",
+      "type": "work",
+      "title": "Fantasy RPG Game Map - High Poly",
+      "categories": [
+        "buildings"
+      ],
+      "summary": "a map entirely produced and brought to life by me for my game Forge a Golem",
+      "cover": "/assets/uploads/682e9cc0d58e0d14.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/ada4d446cd08e868.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/7f6bcdba012870fd.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/25dcdb9d3ee70379.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/d2827c4cd3555146.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/34d0b41b6b72ac55.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/29104009627fcacc.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/be41fb9f35f0f091.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/983980fbb698053f.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/283705800bfa96dd.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/d0231fedc5872b23.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/fe5c747d077c5972.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/cfc02a355304f720.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/0bc93b47e31a3c4c.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/40e4789ec5fc8b7c.mp4",
+          "poster": "/assets/uploads/1ddd47196a241da2.webp",
+          "width": 1360,
+          "height": 768
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/6150e8b96925b111.mp4",
+          "poster": "/assets/uploads/5e3363af4ff6d9d0.webp",
+          "width": 1360,
+          "height": 768
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/4ac1ffc24e67692e.mp4",
+          "poster": "/assets/uploads/6965f4585dfc4d7f.webp",
+          "width": 1360,
+          "height": 768
+        }
+      ],
+      "period": "dec 2026",
+      "tools": "Blender, Roblox Studio",
+      "tags": [
+        "Scripting",
+        "VFX",
+        "SFX",
+        "Building",
+        "3D Modeling"
+      ]
+    },
     {
       "id": "one-punch-simulator-x",
       "type": "game",
