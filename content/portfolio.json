@@ -1,6 +1,89 @@
 {
-  "updatedAt": "2026-12-22T23:28:35.844Z",
+  "updatedAt": "2026-12-23T01:21:52.285Z",
   "projects": [
+    {
+      "id": "1-boxing-legends-for-sale-template",
+      "type": "game",
+      "title": "+1 Boxing Legends [For  Sale Template]",
+      "categories": [
+        "games"
+      ],
+      "cover": "/assets/uploads/a67df8655f89874a.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/141154c9d7d32bc2.webp",
+          "width": 1360,
+          "height": 697
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/7037b3890e4ac32c.webp",
+          "width": 1360,
+          "height": 697
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/22cd8506d920a0cb.webp",
+          "width": 1360,
+          "height": 697
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/c3b8118d205caf53.webp",
+          "width": 1360,
+          "height": 697
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/b9a53a8f5b33767d.mp4",
+          "poster": "/assets/uploads/3ffc602af53c1901.webp",
+          "width": 1360,
+          "height": 768
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/6025024be08b668e.mp4",
+          "poster": "/assets/uploads/da27dff935a7c6b2.webp",
+          "width": 1360,
+          "height": 768
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/4728e48717f4d10e.mp4",
+          "poster": "/assets/uploads/05b37c6d1a6c96cc.webp",
+          "width": 1360,
+          "height": 768
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/9e255c9c4f516d5c.mp4",
+          "poster": "/assets/uploads/6e5293e258534cbf.webp",
+          "width": 1360,
+          "height": 768
+        }
+      ],
+      "role": "Lead Developer / Creator",
+      "responsibilities": [
+        "Everything. (UI, VFX, Map, Models, Animations)",
+        "Credits: external contribution toward improvements to UIs and their animations . Credits to @PhreakZip and @ForeverHD for the TopBarPlus used"
+      ],
+      "status": "For Sale, Not Published",
+      "genre": "Simulator",
+      "period": "2026",
+      "team": "JDV Studio's",
+      "tags": [
+        "plusone",
+        "+1",
+        "simulator",
+        "incremental",
+        "fighting",
+        "stud",
+        "studs",
+        "voxel",
+        "template"
+      ]
+    },
     {
       "id": "stylized-medieval-asset-pack",
       "type": "work",
@@ -208,7 +291,6 @@
         "buildings"
       ],
       "summary": "1000x1000 WildWest Stud-Style Map",
-      "description": "",
       "cover": "/assets/uploads/531d3cbb69cf24ea.webp",
       "featured": true,
       "media": [
@@ -327,7 +409,6 @@
       "summary": "Dash, FireBall, ThunderBolt & Cursed Beam.",
       "description": "Dash, FireBall, ThunderBolt & Cursed Beam.\nSFX, VFX, animation and scripting created by me.",
       "cover": "/assets/uploads/7e7a356daa39b253.webp",
-      "featured": false,
       "media": [
         {
           "type": "video",
@@ -458,9 +539,7 @@
         "buildings"
       ],
       "summary": "Medieval Forest Castle Stud Large Map",
-      "description": "",
       "cover": "/assets/uploads/e01a1df2745b2cb3.webp",
-      "featured": false,
       "media": [
         {
           "type": "image",
@@ -568,9 +647,7 @@
         "buildings"
       ],
       "summary": "1000x1000 City Stud Map",
-      "description": "",
       "cover": "/assets/uploads/239cd8e780ea7882.webp",
-      "featured": false,
       "media": [
         {
           "type": "image",
@@ -653,9 +730,7 @@
         "systems"
       ],
       "summary": "A complete combat system with 3 skills. VFX, SFX, Animation and Scripting, all created by me.",
-      "description": "",
       "cover": "/assets/uploads/bcb2c88947829c3d.webp",
-      "featured": false,
       "media": [
         {
           "type": "video",
@@ -741,9 +816,7 @@
         "buildings"
       ],
       "summary": "6 Bases simulator stud-style map",
-      "description": "",
       "cover": "/assets/uploads/b29bec68e75a4027.webp",
-      "featured": false,
       "media": [
         {
           "type": "image",
@@ -832,10 +905,7 @@
       "categories": [
         "vfx"
       ],
-      "summary": "",
-      "description": "",
       "cover": "/assets/uploads/c4a1e7d90c4c7f7e.webp",
-      "featured": false,
       "media": [
         {
           "type": "video",
@@ -855,9 +925,7 @@
         "buildings"
       ],
       "summary": "A large map for one punch simulator x with several zones",
-      "description": "",
       "cover": "/assets/uploads/7bb245aecafe209c.webp",
-      "featured": false,
       "media": [
         {
           "type": "image",
