@@ -1,6 +1,79 @@
 {
-  "updatedAt": "2026-12-23T02:05:50.744Z",
+  "updatedAt": "2026-12-23T02:11:48.877Z",
   "projects": [
+    {
+      "id": "mystical-mining-adventure",
+      "type": "game",
+      "title": "Mystical Mining Adventure",
+      "categories": [
+        "games"
+      ],
+      "summary": "A fantasy RPG centered on mining, defeating monsters, and evolving with races, ranks, upgrades and prestiges!",
+      "cover": "/assets/uploads/7a0d941b4c1db0e2.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/f3ecb0819b82030d.webp",
+          "width": 1360,
+          "height": 697
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/4b7c62630458364d.mp4",
+          "poster": "/assets/uploads/cda2d3011031a7d5.webp",
+          "width": 816,
+          "height": 432
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/128ade1e4eabbdf6.mp4",
+          "poster": "/assets/uploads/8e35fca8b40c64ab.webp",
+          "width": 816,
+          "height": 432
+        },
+        {
+          "type": "video",
+          "url": "/assets/uploads/a591eeaccdb58e4b.mp4",
+          "poster": "/assets/uploads/e5dab5d335bb0dde.webp",
+          "width": 1360,
+          "height": 688
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/9e4bd38359a57b09.webp",
+          "width": 1360,
+          "height": 768
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/64708874207670f0.webp",
+          "width": 1360,
+          "height": 697
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/2318ba62c5ca6afe.webp",
+          "width": 1360,
+          "height": 697
+        }
+      ],
+      "role": "Owner / Lead Developer",
+      "responsibilities": [
+        "Everything"
+      ],
+      "link": "https://www.roblox.com/games/87833048495258/Mystical-Mining-Adventure",
+      "status": "Released",
+      "genre": "Simulator, RPG",
+      "period": "nov 2026",
+      "team": "Nexus Interactive (Owner)",
+      "facts": [
+        {
+          "label": "Visits",
+          "value": "1k+"
+        }
+      ],
+      "linkLabel": "Play on Roblox!"
+    },
     {
       "id": "fantasy-rpg-game-map-high-poly",
       "type": "work",
