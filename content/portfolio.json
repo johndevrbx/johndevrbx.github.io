@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:19:54.098Z",
+  "updatedAt": "2026-12-23T02:21:03.219Z",
   "projects": [
     {
       "id": "mystical-mining-adventure",
@@ -9,7 +9,7 @@
         "games"
       ],
       "summary": "A fantasy RPG centered on mining, defeating monsters, and evolving with races, ranks, upgrades and prestiges!",
-      "cover": "/assets/uploads/d7ea4d98daa05e19.webp",
+      "cover": "/assets/uploads/b09fbbcef785c3e5.webp",
       "media": [
         {
           "type": "image",
@@ -88,7 +88,7 @@
         "buildings"
       ],
       "summary": "a map entirely produced and brought to life by me for my game Forge a Golem",
-      "cover": "/assets/uploads/d55e9d0ed7d3632d.webp",
+      "cover": "/assets/uploads/6ac588109acb3497.webp",
       "media": [
         {
           "type": "image",
@@ -209,7 +209,7 @@
         "games"
       ],
       "summary": "The sequel to a legendary, infamous Roblox game based on the *One Punch Man* TV series.",
-      "cover": "/assets/uploads/2c71dbbf457216e6.webp",
+      "cover": "/assets/uploads/ae5e1f340aa10ed7.webp",
       "media": [
         {
           "type": "image",
@@ -257,7 +257,7 @@
       "categories": [
         "games"
       ],
-      "cover": "/assets/uploads/7e25c410bd196542.webp",
+      "cover": "/assets/uploads/cf6b639db5489dbb.webp",
       "media": [
         {
           "type": "image",
@@ -310,6 +310,12 @@
           "poster": "/assets/uploads/6e5293e258534cbf.webp",
           "width": 1360,
           "height": 768
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/5d311a4660b80c17.webp",
+          "width": 1672,
+          "height": 941
         }
       ],
       "role": "Lead Developer / Creator",
