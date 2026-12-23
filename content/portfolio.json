@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:16:20.758Z",
+  "updatedAt": "2026-12-23T02:17:45.809Z",
   "projects": [
     {
       "id": "mystical-mining-adventure",
@@ -192,7 +192,8 @@
         "SFX",
         "Building",
         "3D Modeling"
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "one-punch-simulator-x",
@@ -457,7 +458,6 @@
       "summary": "Boss scripting, modeling, particles & sound by me.",
       "description": "Golem bosses. Scripting, model, particles and sound created by me.",
       "cover": "/assets/uploads/74abc0b72340048b.webp",
-      "featured": true,
       "media": [
         {
           "type": "video",
