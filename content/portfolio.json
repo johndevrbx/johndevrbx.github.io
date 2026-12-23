@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-23T01:27:02.640Z",
+  "updatedAt": "2026-12-23T01:36:44.012Z",
   "projects": [
+    {
+      "id": "one-punch-simulator-x",
+      "type": "game",
+      "title": "One Punch Simulator X",
+      "categories": [
+        "games"
+      ],
+      "summary": "The sequel to a legendary, infamous Roblox game based on the *One Punch Man* TV series.",
+      "cover": "/assets/uploads/5328dd7da48a5081.webp",
+      "media": [
+        {
+          "type": "image",
+          "url": "/assets/uploads/1d3e283d3b08766d.webp",
+          "width": 1359,
+          "height": 696
+        }
+      ],
+      "role": "Co-Owner / Developer",
+      "responsibilities": [
+        "Building Contribuitions",
+        "Marketing Assistance",
+        "Human Resources Chief & Community Relations Manager",
+        "Active participation as an idea designer and project manager from the project's inception, working alongside PhreakZip [Lead Developer & Owner]"
+      ],
+      "link": "https://www.roblox.com/games/114277600105169/One-Punch-Simulator-X",
+      "status": "Discontinued",
+      "genre": "Simulator",
+      "period": "2024-2026",
+      "team": "Unreal X  Games",
+      "facts": [
+        {
+          "label": "Visits",
+          "value": "1.0M+"
+        }
+      ],
+      "linkLabel": "Play on Roblox!"
+    },
     {
       "id": "1-boxing-legends-for-sale-template",
       "type": "game",
