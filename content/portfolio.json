@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:17:45.809Z",
+  "updatedAt": "2026-12-23T02:19:54.098Z",
   "projects": [
     {
       "id": "mystical-mining-adventure",
@@ -55,6 +55,12 @@
           "url": "/assets/uploads/2318ba62c5ca6afe.webp",
           "width": 1360,
           "height": 697
+        },
+        {
+          "type": "image",
+          "url": "/assets/uploads/1583639953b32a16.webp",
+          "width": 1919,
+          "height": 1080
         }
       ],
       "role": "Owner / Lead Developer",
